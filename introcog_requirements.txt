@@ -1,0 +1,4 @@
+PyPDF2==3.0.1
+google-genai>=1.53.0
+pydantic>=2.12.3
+pyinstaller==6.3.0
